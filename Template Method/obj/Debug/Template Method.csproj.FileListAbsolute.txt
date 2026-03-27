@@ -1,0 +1,10 @@
+D:\колледж\КПЗ\Template Method\Template Method\bin\Debug\Template Method.exe.config
+D:\колледж\КПЗ\Template Method\Template Method\bin\Debug\Template Method.exe
+D:\колледж\КПЗ\Template Method\Template Method\bin\Debug\Template Method.pdb
+D:\колледж\КПЗ\Template Method\Template Method\obj\Debug\Template Method.csproj.AssemblyReference.cache
+D:\колледж\КПЗ\Template Method\Template Method\obj\Debug\Template_Method.Form1.resources
+D:\колледж\КПЗ\Template Method\Template Method\obj\Debug\Template_Method.Properties.Resources.resources
+D:\колледж\КПЗ\Template Method\Template Method\obj\Debug\Template Method.csproj.GenerateResource.cache
+D:\колледж\КПЗ\Template Method\Template Method\obj\Debug\Template Method.csproj.CoreCompileInputs.cache
+D:\колледж\КПЗ\Template Method\Template Method\obj\Debug\Template Method.exe
+D:\колледж\КПЗ\Template Method\Template Method\obj\Debug\Template Method.pdb
